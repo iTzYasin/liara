@@ -1,7 +1,7 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-07T10:31:02.940Z",
-  "sourceCommit": "003b7e11b4b196b316527ded6aa00dc9dad8a5c2",
+  "generatedAt": "2026-12-08T00:02:04.691Z",
+  "sourceCommit": "3b0ef04474409682a589907ca70e2b1dc41c1b65",
   "source": "Liara official docs corpus; scenarios curated from PRD §23",
   "distribution": {
     "direct-single-document": 35,
